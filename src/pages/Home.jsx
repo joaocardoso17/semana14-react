@@ -29,7 +29,7 @@ export default function Home() {
         />
         <div className="relative max-w-2xl">
           <p className="mb-4 text-sm font-bold uppercase tracking-[0.2em] text-violet-300">
-            Projeto final · entrega parcial
+            Projeto final · entrega final
           </p>
           <h1 className="text-4xl font-black tracking-tight sm:text-6xl">
             Pessoas e ideias, conectadas.
